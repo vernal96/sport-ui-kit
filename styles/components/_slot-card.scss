@@ -1,0 +1,55 @@
+.ui-slot-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.ui-slot-card__top,
+.ui-slot-card__bottom {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.ui-progress {
+  overflow: hidden;
+  height: 0.5rem;
+  background: var(--ui-surface-2);
+  border-radius: 999px;
+}
+
+.ui-progress__value {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+}
+
+.ui-progress__value--available {
+  background: var(--ui-success);
+}
+
+.ui-progress__value--booked {
+  background: var(--ui-primary);
+}
+
+.ui-progress__value--warning {
+  background: var(--ui-warning);
+}
+
+.ui-progress__value--danger {
+  background: var(--ui-danger);
+}
+
+.ui-progress__value--58 {
+  width: 58%;
+}
+
+.ui-progress__value--94 {
+  width: 94%;
+}
+
+.ui-progress__value--100 {
+  width: 100%;
+}

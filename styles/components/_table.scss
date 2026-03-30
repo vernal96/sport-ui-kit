@@ -1,0 +1,38 @@
+.ui-table-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.ui-table-wrap {
+  overflow-x: auto;
+}
+
+.ui-table {
+  width: 100%;
+  min-width: 40rem;
+  font-size: 0.875rem;
+}
+
+.ui-table thead tr {
+  background: var(--ui-surface-2);
+}
+
+.ui-table th,
+.ui-table td {
+  padding: 1rem 1.25rem;
+  text-align: left;
+}
+
+.ui-table th {
+  color: var(--ui-text);
+  font-weight: 600;
+}
+
+.ui-table td {
+  color: var(--ui-subtext);
+  border-top: 1px solid var(--ui-border);
+}
+
+.ui-table td strong {
+  color: var(--ui-text);
+}

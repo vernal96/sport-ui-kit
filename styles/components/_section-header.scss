@@ -1,0 +1,15 @@
+.ui-section-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.ui-section-header__title {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.ui-section-header__subtitle {
+  margin: 0;
+  font-size: 0.875rem;
+}

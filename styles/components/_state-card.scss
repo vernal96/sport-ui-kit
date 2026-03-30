@@ -1,0 +1,67 @@
+.ui-state-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ui-state-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.ui-form-state {
+  padding: 1rem;
+  background: var(--ui-surface-2);
+  border: 1px solid var(--ui-border);
+  border-radius: var(--ui-radius-lg);
+}
+
+.ui-form-state--focus {
+  border-color: var(--ui-primary);
+}
+
+.ui-form-state--success {
+  border-color: var(--ui-success);
+}
+
+.ui-form-state--error {
+  border-color: var(--ui-danger);
+}
+
+.ui-form-state__control {
+  margin-top: 0.75rem;
+  padding: 0.875rem 0.75rem;
+  color: var(--ui-subtext);
+  background: var(--ui-surface);
+  border: 1px solid var(--ui-border);
+  border-radius: var(--ui-radius-sm);
+}
+
+.ui-form-state--focus .ui-form-state__control {
+  border-color: var(--ui-primary);
+}
+
+.ui-form-state--success .ui-form-state__control {
+  border-color: var(--ui-success);
+}
+
+.ui-form-state--error .ui-form-state__control {
+  border-color: var(--ui-danger);
+}
+
+.ui-form-state__helper {
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--ui-subtext);
+}
+
+.ui-form-state--success .ui-form-state__helper {
+  color: var(--ui-success);
+}
+
+.ui-form-state--error .ui-form-state__helper {
+  color: var(--ui-danger);
+}

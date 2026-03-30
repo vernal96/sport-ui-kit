@@ -1,0 +1,70 @@
+.ui-modal-card,
+.ui-bottom-sheet {
+  padding: 0;
+  overflow: hidden;
+}
+
+.ui-modal-card__header,
+.ui-table-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--ui-border);
+}
+
+.ui-modal-card > .ui-stack,
+.ui-bottom-sheet > .ui-stack {
+  padding: 1.25rem;
+}
+
+.ui-modal-card__close {
+  width: 2.25rem;
+  height: 2.25rem;
+  background: var(--ui-surface-2);
+  border: 1px solid var(--ui-border);
+  border-radius: var(--ui-radius-md);
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ui-modal-card__close:hover {
+  border-color: var(--ui-primary);
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.12);
+}
+
+.ui-modal-card__close::before,
+.ui-modal-card__close::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0.875rem;
+  height: 1.5px;
+  background: var(--ui-text);
+  border-radius: 999px;
+}
+
+.ui-modal-card__close {
+  position: relative;
+}
+
+.ui-modal-card__close::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.ui-modal-card__close::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+.ui-bottom-sheet__handle {
+  width: 3.5rem;
+  height: 0.375rem;
+  margin: 0.75rem auto 0;
+  background: var(--ui-border);
+  border-radius: 999px;
+}
+
+.ui-actions--end {
+  justify-content: flex-end;
+}

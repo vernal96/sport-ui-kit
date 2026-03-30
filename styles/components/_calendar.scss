@@ -1,0 +1,47 @@
+.ui-calendar {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.ui-calendar__weekday,
+.ui-calendar__date {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--ui-radius-sm);
+}
+
+.ui-calendar__weekday {
+  min-height: 2rem;
+  color: var(--ui-subtext);
+  font-size: 0.75rem;
+}
+
+.ui-calendar__date {
+  min-height: 2.5rem;
+  padding: 0;
+  color: var(--ui-text);
+  background: var(--ui-surface);
+  border: 1px solid var(--ui-border);
+  border-radius: var(--ui-radius-sm);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+}
+
+.ui-calendar__date:hover {
+  border-color: color-mix(in srgb, var(--ui-primary) 38%, var(--ui-border));
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.1);
+}
+
+.ui-calendar__date--selected {
+  color: #fff;
+  background: var(--ui-primary);
+  border-color: var(--ui-primary);
+}
+
+.ui-calendar__date--soft {
+  background: var(--ui-primary-soft);
+}
