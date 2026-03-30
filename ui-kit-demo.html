@@ -1,526 +1,1137 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Lorem UI Kit</title>
-  <link rel="stylesheet" href="./styles/ui-kit.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>
+        Lorem UI Kit
+    </title>
+    <link rel="stylesheet" href="./styles/ui-kit.css">
 </head>
 <body>
-  <main class="ui-kit-page" data-theme="dark" id="ui-root">
+<main class="ui-kit-page" data-theme="dark" id="ui-root">
     <div class="ui-kit-shell">
-      <header class="ui-kit-hero">
-        <div class="ui-kit-hero__topbar">
-          <div>
-            <span class="ui-kicker">Lorem ipsum</span>
-            <h1 class="ui-kit-hero__title">Lorem UI Kit</h1>
-            <p class="ui-kit-hero__subtitle">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-          </div>
-          <div class="ui-theme-switcher" role="tablist" aria-label="Lorem ipsum">
-            <button class="ui-theme-switcher__button ui-theme-switcher__button--active" type="button" data-theme-toggle="dark">Dark</button>
-            <button class="ui-theme-switcher__button" type="button" data-theme-toggle="light">Light</button>
-          </div>
-        </div>
-      </header>
-
-      <div class="ui-stack ui-stack--lg">
-        <section class="ui-card ui-stack">
-          <header class="ui-section-header">
-            <h2 class="ui-section-header__title">Lorem ipsum</h2>
-            <p class="ui-section-header__subtitle">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-          </header>
-          <div class="ui-inline">
-            <button class="ui-button ui-button--primary" type="button">Lorem primary</button>
-            <button class="ui-button" type="button">Lorem secondary</button>
-            <button class="ui-button ui-button--ghost" type="button">Lorem ghost</button>
-          </div>
-          <div class="ui-inline">
-            <span class="ui-badge ui-badge--available">Lorem</span>
-            <span class="ui-badge ui-badge--warning">Ipsum</span>
-            <span class="ui-badge ui-badge--booked">Dolor</span>
-            <span class="ui-badge ui-badge--danger">Sit</span>
-            <span class="ui-badge ui-badge--info">Amet</span>
-          </div>
-        </section>
-
-        <div class="ui-grid ui-grid--showcase">
-          <section class="ui-card ui-stack">
-            <header class="ui-section-header"><h2 class="ui-section-header__title">Lorem cards</h2></header>
-            <div class="ui-surface-panel"><div class="ui-card-title">Lorem input</div><div class="ui-text-muted ui-text-muted--xs">Lorem ipsum dolor sit amet</div></div>
-            <div class="ui-surface-panel"><div class="ui-card-title">Lorem select</div><div class="ui-text-muted ui-text-muted--xs">Lorem ipsum dolor sit amet</div></div>
-            <section class="ui-card ui-event-card">
-              <div class="ui-event-card__top">
-                <div class="ui-stack ui-stack--xs">
-                  <div class="ui-inline">
-                    <span class="ui-badge ui-badge--info">Lorem</span>
-                    <span class="ui-badge ui-badge--available">Ipsum 06</span>
-                  </div>
-                  <h3 class="ui-title">Lorem ipsum dolor sit amet</h3>
-                  <p class="ui-text-muted">Lorem · 11.04 · 18:30 · Ipsum · 12</p>
+        <header class="ui-kit-hero">
+            <div class="ui-kit-hero__topbar">
+                <div>
+              <span class="ui-kicker">
+                Lorem ipsum
+              </span>
+                    <h1 class="ui-kit-hero__title">
+                        UI Kit
+                    </h1>
+                    <p class="ui-kit-hero__subtitle">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
                 </div>
-                <span class="ui-chip">Lorem</span>
-              </div>
-              <div class="ui-event-card__bottom">
-                <div class="ui-user-inline">
-                  <span class="ui-avatar"></span>
-                  <span><strong class="ui-user-inline__name">Lorem Club</strong><span class="ui-user-inline__role">Ipsum</span></span>
+                <div class="ui-theme-switcher" role="tablist" aria-label="Lorem ipsum">
+                    <button class="ui-theme-switcher__button ui-theme-switcher__button--active" type="button"
+                            data-theme-toggle="dark">
+                        Dark
+                    </button>
+                    <button class="ui-theme-switcher__button" type="button" data-theme-toggle="light">
+                        Light
+                    </button>
                 </div>
-                <button class="ui-button ui-button--primary" type="button">Lorem action</button>
-              </div>
+            </div>
+        </header>
+        <div class="ui-stack ui-stack--lg">
+            <section class="ui-card ui-stack">
+                <header class="ui-section-header">
+                    <h2 class="ui-section-header__title">
+                        Lorem ipsum
+                    </h2>
+                    <p class="ui-section-header__subtitle">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                </header>
+                <div class="ui-inline">
+                    <button class="ui-button ui-button--primary" type="button">
+                        Primary
+                    </button>
+                    <button class="ui-button" type="button">
+                        Secondary
+                    </button>
+                    <button class="ui-button ui-button--ghost" type="button">
+                        Ghost
+                    </button>
+                </div>
+                <div class="ui-inline">
+              <span class="ui-badge ui-badge--available">
+                Available
+              </span>
+                    <span class="ui-badge ui-badge--warning">
+                Warning
+              </span>
+                    <span class="ui-badge ui-badge--booked">
+                Booked
+              </span>
+                    <span class="ui-badge ui-badge--danger">
+                Danger
+              </span>
+                    <span class="ui-badge ui-badge--info">
+                Info
+              </span>
+                </div>
             </section>
-          </section>
-
-          <section class="ui-card ui-stack">
-            <header class="ui-section-header"><h2 class="ui-section-header__title">Lorem navigation</h2></header>
-            <div class="ui-inline" data-pill-group="main-tabs" data-pill-mode="single">
-              <button class="ui-button ui-button--pill ui-pill ui-button--pill-active ui-pill--active" type="button">Lorem active</button>
-              <button class="ui-button ui-button--pill ui-pill" type="button">Lorem tab</button>
+            <div class="ui-grid ui-grid--showcase">
+                <section class="ui-card ui-stack">
+                    <header class="ui-section-header">
+                        <h2 class="ui-section-header__title">
+                            Cards
+                        </h2>
+                    </header>
+                    <div class="ui-surface-panel">
+                        <div class="ui-card-title">
+                            Input
+                        </div>
+                        <div class="ui-text-muted ui-text-muted--xs">
+                            Lorem ipsum dolor sit amet
+                        </div>
+                    </div>
+                    <div class="ui-surface-panel">
+                        <div class="ui-card-title">
+                            Select
+                        </div>
+                        <div class="ui-text-muted ui-text-muted--xs">
+                            Lorem ipsum dolor sit amet
+                        </div>
+                    </div>
+                    <section class="ui-card ui-event-card">
+                        <div class="ui-event-card__top">
+                            <div class="ui-stack ui-stack--xs">
+                                <div class="ui-inline">
+                      <span class="ui-badge ui-badge--info">
+                        Lorem
+                      </span>
+                                    <span class="ui-badge ui-badge--available">
+                        Ipsum
+                      </span>
+                                </div>
+                                <h3 class="ui-title">
+                                    Lorem ipsum dolor sit amet
+                                </h3>
+                                <p class="ui-text-muted">
+                                    From · 11.04 · 18:30 · To · 12
+                                </p>
+                            </div>
+                            <span class="ui-chip">
+                    Lorem
+                  </span>
+                        </div>
+                        <div class="ui-event-card__bottom">
+                            <div class="ui-user-inline">
+                    <span class="ui-avatar">
+                    </span>
+                                <span>
+                      <strong class="ui-user-inline__name">
+                        Creator name
+                      </strong>
+                      <span
+                              class="ui-user-inline__role">
+                        Ipsum
+                      </span>
+                    </span>
+                            </div>
+                            <button class="ui-button ui-button--primary" type="button">
+                                Action
+                            </button>
+                        </div>
+                    </section>
+                </section>
+                <section class="ui-card ui-stack">
+                    <header class="ui-section-header">
+                        <h2 class="ui-section-header__title">
+                            Navigation
+                        </h2>
+                    </header>
+                    <div class="ui-inline" data-pill-group="main-tabs" data-pill-mode="single">
+                        <button class="ui-button ui-button--pill ui-pill ui-button--pill-active ui-pill--active"
+                                type="button">
+                            Active tab
+                        </button>
+                        <button class="ui-button ui-button--pill ui-pill" type="button">
+                            Tab
+                        </button>
+                    </div>
+                    <div class="ui-grid ui-grid--two-tight">
+                        <section class="ui-card ui-slot-card">
+                            <div class="ui-slot-card__top">
+                                <div>
+                                    <h3 class="ui-card-title">
+                                        Variable 1
+                                    </h3>
+                                    <p class="ui-text-muted ui-text-muted--xs">
+                                        Lorem ipsum
+                                    </p>
+                                </div>
+                                <span class="ui-badge ui-badge--available">
+                      Lorem
+                    </span>
+                            </div>
+                            <div class="ui-progress">
+                    <span
+                            class="ui-progress__value ui-progress__value--available ui-progress__value--58">
+                    </span>
+                            </div>
+                            <div class="ui-slot-card__bottom">
+                    <span class="ui-text-muted ui-text-muted--xs">
+                      Now 40 · Max 90
+                    </span>
+                                <button class="ui-button ui-button--tint" type="button">
+                                    Join
+                                </button>
+                            </div>
+                        </section>
+                        <section class="ui-card ui-slot-card">
+                            <div class="ui-slot-card__top">
+                                <div>
+                                    <h3 class="ui-card-title">
+                                        Variable 2
+                                    </h3>
+                                    <p class="ui-text-muted ui-text-muted--xs">
+                                        Lorem ipsum
+                                    </p>
+                                </div>
+                                <span class="ui-badge ui-badge--warning">
+                      Ipsum
+                    </span>
+                            </div>
+                            <div class="ui-progress">
+                    <span
+                            class="ui-progress__value ui-progress__value--warning ui-progress__value--94">
+                    </span>
+                            </div>
+                            <div class="ui-slot-card__bottom">
+                    <span class="ui-text-muted ui-text-muted--xs">
+                      Now 40 · Max 90
+                    </span>
+                                <button class="ui-button ui-button--tint" type="button">
+                                    Queue
+                                </button>
+                            </div>
+                        </section>
+                    </div>
+                </section>
             </div>
-            <div class="ui-grid ui-grid--two-tight">
-              <section class="ui-card ui-slot-card">
-                <div class="ui-slot-card__top">
-                  <div><h3 class="ui-card-title">Lorem wave</h3><p class="ui-text-muted ui-text-muted--xs">Lorem ipsum</p></div>
-                  <span class="ui-badge ui-badge--available">Lorem</span>
+            <section class="ui-card ui-stack">
+                <header class="ui-section-header">
+                    <h2 class="ui-section-header__title">
+                        States
+                    </h2>
+                    <p class="ui-section-header__subtitle">
+                        Lorem ipsum dolor sit amet.
+                    </p>
+                </header>
+                <div class="ui-grid ui-grid--form-states">
+                    <div class="ui-form-state ui-form-state--default">
+                        <div class="ui-card-title">
+                            Default
+                        </div>
+                        <div class="ui-form-state__control">
+                            Lorem ipsum
+                        </div>
+                        <div class="ui-form-state__helper">
+                            Lorem ipsum dolor
+                        </div>
+                    </div>
+                    <div class="ui-form-state ui-form-state--focus">
+                        <div class="ui-card-title">
+                            Focus
+                        </div>
+                        <div class="ui-form-state__control">
+                            Lorem ipsum
+                        </div>
+                        <div class="ui-form-state__helper">
+                            Lorem ipsum dolor
+                        </div>
+                    </div>
+                    <div class="ui-form-state ui-form-state--success">
+                        <div class="ui-card-title">
+                            Success
+                        </div>
+                        <div class="ui-form-state__control">
+                            Lorem ipsum
+                        </div>
+                        <div class="ui-form-state__helper">
+                            Lorem ipsum dolor
+                        </div>
+                    </div>
+                    <div class="ui-form-state ui-form-state--error">
+                        <div class="ui-card-title">
+                            Error
+                        </div>
+                        <div class="ui-form-state__control">
+                            Lorem ipsum
+                        </div>
+                        <div class="ui-form-state__helper">
+                            Lorem ipsum dolor
+                        </div>
+                    </div>
                 </div>
-                <div class="ui-progress"><span class="ui-progress__value ui-progress__value--available ui-progress__value--58"></span></div>
-                <div class="ui-slot-card__bottom">
-                  <span class="ui-text-muted ui-text-muted--xs">Lorem 40 · Ipsum 90</span>
-                  <button class="ui-button ui-button--tint" type="button">Lorem join</button>
-                </div>
-              </section>
-              <section class="ui-card ui-slot-card">
-                <div class="ui-slot-card__top">
-                  <div><h3 class="ui-card-title">Lorem reserve</h3><p class="ui-text-muted ui-text-muted--xs">Lorem ipsum</p></div>
-                  <span class="ui-badge ui-badge--warning">Ipsum</span>
-                </div>
-                <div class="ui-progress"><span class="ui-progress__value ui-progress__value--warning ui-progress__value--94"></span></div>
-                <div class="ui-slot-card__bottom">
-                  <span class="ui-text-muted ui-text-muted--xs">Lorem 40 · Ipsum 90</span>
-                  <button class="ui-button ui-button--tint" type="button">Lorem queue</button>
-                </div>
-              </section>
-            </div>
-          </section>
-        </div>
-
-        <section class="ui-card ui-stack">
-          <header class="ui-section-header">
-            <h2 class="ui-section-header__title">Lorem states</h2>
-            <p class="ui-section-header__subtitle">Lorem ipsum dolor sit amet.</p>
-          </header>
-          <div class="ui-grid ui-grid--form-states">
-            <div class="ui-form-state ui-form-state--default"><div class="ui-card-title">Lorem default</div><div class="ui-form-state__control">Lorem ipsum</div><div class="ui-form-state__helper">Lorem ipsum dolor</div></div>
-            <div class="ui-form-state ui-form-state--focus"><div class="ui-card-title">Lorem focus</div><div class="ui-form-state__control">Lorem ipsum</div><div class="ui-form-state__helper">Lorem ipsum dolor</div></div>
-            <div class="ui-form-state ui-form-state--success"><div class="ui-card-title">Lorem success</div><div class="ui-form-state__control">Lorem ipsum</div><div class="ui-form-state__helper">Lorem ipsum dolor</div></div>
-            <div class="ui-form-state ui-form-state--error"><div class="ui-card-title">Lorem error</div><div class="ui-form-state__control">Lorem ipsum</div><div class="ui-form-state__helper">Lorem ipsum dolor</div></div>
-          </div>
-        </section>
-
-        <div class="ui-grid ui-grid--two">
-          <section class="ui-card ui-stack">
-            <header class="ui-section-header"><h2 class="ui-section-header__title">Lorem text</h2><p class="ui-section-header__subtitle">Lorem ipsum dolor sit amet.</p></header>
-            <label class="ui-field"><span class="ui-field__label-row"><span class="ui-field__label">Lorem title</span><span class="ui-field__required">*</span></span><span class="ui-field__control"><span class="ui-row"><input class="ui-field__input" type="text" value="Lorem ipsum dolor"><span class="ui-text-muted ui-text-muted--xs">12/80</span></span></span><span class="ui-field__helper">Lorem ipsum dolor sit amet.</span></label>
-            <label class="ui-field"><span class="ui-field__label-row"><span class="ui-field__label">Lorem short</span></span><span class="ui-field__control"><span class="ui-text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</span></span><span class="ui-field__helper">Lorem ipsum dolor sit amet.</span></label>
-            <label class="ui-field"><span class="ui-field__label-row"><span class="ui-field__label">Lorem long</span></span><span class="ui-field__control ui-field__control--success"><span class="ui-text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</span></span><span class="ui-field__helper ui-field__helper--success">Lorem ipsum dolor sit amet.</span></label>
-          </section>
-
-          <section class="ui-card ui-stack">
-            <header class="ui-section-header"><h2 class="ui-section-header__title">Lorem select</h2><p class="ui-section-header__subtitle">Lorem ipsum dolor sit amet.</p></header>
-            <label class="ui-field">
-              <span class="ui-field__label-row"><span class="ui-field__label">Lorem search</span></span>
-              <span class="ui-field__control">
-                <span class="ui-search-field">
-                  <input class="ui-search-field__input" id="searchInput" type="text" value="" placeholder="Lorem ipsum dolor sit amet">
-                  <button class="ui-search-field__button" type="button" id="searchTrigger" aria-label="Lorem search">
-                    <svg class="ui-icon ui-icon--search" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4.75a5.75 5.75 0 1 0 0 11.5a5.75 5.75 0 0 0 0-11.5Zm0-1.5a7.25 7.25 0 1 1 0 14.5a7.25 7.25 0 0 1 0-14.5Zm6.04 12.23l4.21 4.2l-1.06 1.07l-4.21-4.21l1.06-1.06Z" fill="currentColor"/></svg>
-                  </button>
+            </section>
+            <div class="ui-grid ui-grid--two">
+                <section class="ui-card ui-stack">
+                    <header class="ui-section-header">
+                        <h2 class="ui-section-header__title">
+                            Text
+                        </h2>
+                        <p class="ui-section-header__subtitle">
+                            Lorem ipsum dolor sit amet.
+                        </p>
+                    </header>
+                    <label class="ui-field">
+                <span class="ui-field__label-row">
+                  <span
+                          class="ui-field__label">
+                    Lorem title
+                  </span>
+                  <span
+                          class="ui-field__required">
+                    *
+                  </span>
                 </span>
-              </span>
-            </label>
-
-            <label class="ui-field">
-              <span class="ui-field__label-row"><span class="ui-field__label">Lorem format</span></span>
-              <span class="ui-field__control">
-                <div class="ui-select" data-select>
-                  <button class="ui-field-button" type="button" data-select-trigger>
-                    <span class="ui-field-button__content"><span data-select-value>Lorem</span></span>
-                    <svg class="ui-icon ui-icon--chevron" data-select-icon viewBox="0 0 24 24" aria-hidden="true"><path d="M6.47 8.97a.75.75 0 0 1 1.06 0L12 13.44l4.47-4.47a.75.75 0 1 1 1.06 1.06l-5 5a.75.75 0 0 1-1.06 0l-5-5a.75.75 0 0 1 0-1.06Z" fill="currentColor"/></svg>
-                  </button>
-                  <div class="ui-select__menu" hidden>
-                    <button class="ui-select__option ui-select__option--selected" type="button">Lorem</button>
-                    <button class="ui-select__option" type="button">Ipsum</button>
-                    <button class="ui-select__option" type="button">Dolor</button>
-                    <button class="ui-select__option" type="button">Amet</button>
-                  </div>
-                </div>
-              </span>
-              <span class="ui-field__helper">Lorem ipsum dolor sit amet.</span>
-            </label>
-
-            <label class="ui-field"><span class="ui-field__label-row"><span class="ui-field__label">Lorem chips</span></span><span class="ui-field__control"><span class="ui-inline"><span class="ui-badge ui-badge--booked">Lorem</span><span class="ui-badge ui-badge--booked">Ipsum</span><span class="ui-badge">Dolor</span></span></span><span class="ui-field__helper">Lorem ipsum dolor sit amet.</span></label>
-            <div class="ui-grid ui-grid--choices">
-              <button class="ui-choice" data-checkbox type="button"><span class="ui-choice__icon ui-choice__icon--checkbox ui-choice__icon--checked"><span class="ui-choice__mark ui-choice__mark--checkbox"></span></span><span class="ui-choice__label">Lorem option</span></button>
-              <button class="ui-choice" data-checkbox type="button"><span class="ui-choice__icon ui-choice__icon--checkbox"></span><span class="ui-choice__label">Ipsum option</span></button>
-              <button class="ui-choice" data-radio="visibility" data-value="public" type="button"><span class="ui-choice__icon ui-choice__icon--radio ui-choice__icon--checked"><span class="ui-choice__mark ui-choice__mark--radio"></span></span><span class="ui-choice__label">Lorem public</span></button>
-              <button class="ui-choice" data-radio="visibility" data-value="private" type="button"><span class="ui-choice__icon ui-choice__icon--radio"></span><span class="ui-choice__label">Lorem private</span></button>
-            </div>
-          </section>
-
-          <section class="ui-card ui-stack">
-            <header class="ui-section-header"><h2 class="ui-section-header__title">Lorem structured</h2><p class="ui-section-header__subtitle">Lorem ipsum dolor sit amet.</p></header>
-            <div class="ui-grid ui-grid--two-tight">
-              <label class="ui-field"><span class="ui-field__label-row"><span class="ui-field__label">Lorem date</span></span><span class="ui-field__control"><span class="ui-date-field"><input class="ui-date-field__input" id="eventDateInput" type="date" value="2026-04-11"><span class="ui-date-field__icon" aria-hidden="true"><svg class="ui-icon ui-icon--calendar" viewBox="0 0 24 24"><path d="M7 2.75a.75.75 0 0 1 .75.75V5h8.5V3.5a.75.75 0 0 1 1.5 0V5h.75A2.5 2.5 0 0 1 21 7.5v10A2.5 2.5 0 0 1 18.5 20h-13A2.5 2.5 0 0 1 3 17.5v-10A2.5 2.5 0 0 1 5.5 5h.75V3.5A.75.75 0 0 1 7 2.75ZM4.5 9v8.5c0 .55.45 1 1 1h13a1 1 0 0 0 1-1V9h-15Zm1-2.5a1 1 0 0 0-1 1V7.5h15v-.0a1 1 0 0 0-1-1h-.75v1a.75.75 0 0 1-1.5 0v-1h-8.5v1a.75.75 0 0 1-1.5 0v-1H5.5Z" fill="currentColor"/></svg></span></span></span><span class="ui-field__helper">Lorem ipsum dolor sit amet.</span></label>
-              <label class="ui-field"><span class="ui-field__label-row"><span class="ui-field__label">Lorem time</span></span><span class="ui-field__control"><button class="ui-field-button" type="button"><span>18:30</span><span class="ui-text-muted">🕒</span></button></span><span class="ui-field__helper">Lorem ipsum dolor sit amet.</span></label>
-              <label class="ui-field"><span class="ui-field__label-row"><span class="ui-field__label">Lorem phone</span></span><span class="ui-field__control"><span class="ui-row ui-row--start"><span class="ui-text-muted">+000</span><span>0000 0000</span></span></span></label>
-              <label class="ui-field"><span class="ui-field__label-row"><span class="ui-field__label">Lorem price</span></span><span class="ui-field__control ui-field__control--error"><span class="ui-row ui-row--start"><span class="ui-text-muted">$</span><span>12.00</span></span></span><span class="ui-field__helper ui-field__helper--error">Lorem ipsum dolor sit amet.</span></label>
-            </div>
-            <div class="ui-grid ui-grid--two-tight">
-              <button class="ui-toggle" data-switch type="button"><span class="ui-toggle__label">Lorem toggle on</span><span class="ui-toggle__track ui-toggle__track--enabled"><span class="ui-toggle__thumb"></span></span></button>
-              <button class="ui-toggle" data-switch type="button"><span class="ui-toggle__label">Lorem toggle off</span><span class="ui-toggle__track"><span class="ui-toggle__thumb"></span></span></button>
-            </div>
-          </section>
-
-          <section class="ui-card ui-stack">
-            <header class="ui-section-header"><h2 class="ui-section-header__title">Lorem segments</h2><p class="ui-section-header__subtitle">Lorem ipsum dolor sit amet.</p></header>
-            <div class="ui-inline" data-pill-group="saved-tabs" data-pill-mode="single">
-              <button class="ui-button ui-button--pill ui-pill ui-button--pill-active ui-pill--active" type="button">Lorem one</button>
-              <button class="ui-button ui-button--pill ui-pill" type="button">Lorem two</button>
-              <button class="ui-button ui-button--pill ui-pill" type="button">Lorem three</button>
-            </div>
-            <div class="ui-grid ui-grid--two-tight">
-              <div class="ui-surface-panel"><div class="ui-card-title">Lorem segmented</div><div class="ui-inline ui-inline--margin-top" data-pill-group="approval-mode" data-pill-mode="single"><button class="ui-button ui-button--pill ui-pill ui-button--pill-active ui-pill--active" type="button">Lorem auto</button><button class="ui-button ui-button--pill ui-pill" type="button">Lorem manual</button></div></div>
-              <div class="ui-surface-panel"><div class="ui-card-title">Lorem chips</div><div class="ui-inline ui-inline--margin-top"><span class="ui-badge ui-badge--available">Lorem</span><span class="ui-badge ui-badge--info">Ipsum</span><span class="ui-badge">Dolor</span></div></div>
-            </div>
-          </section>
-
-          <section class="ui-card ui-stack">
-            <header class="ui-section-header"><h2 class="ui-section-header__title">Lorem controls</h2><p class="ui-section-header__subtitle">Lorem ipsum dolor sit amet.</p></header>
-            <div class="ui-grid ui-grid--two-tight">
-              <label class="ui-field"><span class="ui-field__label-row"><span class="ui-field__label">Lorem files</span></span><span class="ui-field__control"><button class="ui-dropzone" type="button"><span><strong class="ui-card-title">Lorem upload</strong><span class="ui-text-muted ui-text-muted--xs">Lorem ipsum dolor</span></span><span class="ui-text-muted">⤴</span></button></span><span class="ui-field__helper">Lorem ipsum dolor sit amet.</span></label>
-              <label class="ui-field">
-                <span class="ui-field__label-row"><span class="ui-field__label">Lorem owner</span></span>
-                <span class="ui-field__control">
+                        <span class="ui-field__control">
+                  <span
+                          class="ui-row">
+                    <input class="ui-field__input" type="text" value="Lorem ipsum dolor">
+                    <span
+                            class="ui-text-muted ui-text-muted--xs">
+                      12/80
+                    </span>
+                  </span>
+                </span>
+                        <span
+                                class="ui-field__helper">
+                  Lorem ipsum dolor sit amet.
+                </span>
+                    </label>
+                    <label class="ui-field">
+                <span class="ui-field__label-row">
+                  <span
+                          class="ui-field__label">
+                    Lorem short
+                  </span>
+                </span>
+                        <span class="ui-field__control">
+                  <span
+                          class="ui-text-muted">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+                  </span>
+                </span>
+                        <span
+                                class="ui-field__helper">
+                  Lorem ipsum dolor sit amet.
+                </span>
+                    </label>
+                    <label class="ui-field">
+                <span class="ui-field__label-row">
+                  <span
+                          class="ui-field__label">
+                    Lorem long
+                  </span>
+                </span>
+                        <span
+                                class="ui-field__control ui-field__control--success">
+                  <span class="ui-text-muted">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  </span>
+                </span>
+                        <span
+                                class="ui-field__helper ui-field__helper--success">
+                  Lorem ipsum dolor sit amet.
+                </span>
+                    </label>
+                </section>
+                <section class="ui-card ui-stack">
+                    <header class="ui-section-header">
+                        <h2 class="ui-section-header__title">
+                            Inputs 1
+                        </h2>
+                        <p class="ui-section-header__subtitle">
+                            Lorem ipsum dolor sit amet.
+                        </p>
+                    </header>
+                    <label class="ui-field">
+                <span class="ui-field__label-row">
+                  <span class="ui-field__label">
+                    Search
+                  </span>
+                </span>
+                        <span class="ui-field__control">
+                  <span class="ui-search-field">
+                    <input class="ui-search-field__input" id="searchInput" type="text" value=""
+                           placeholder="Lorem ipsum dolor sit amet">
+                    <button class="ui-search-field__button" type="button" id="searchTrigger" aria-label="Search">
+                      <svg class="ui-icon ui-icon--search" viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                                d="M10.5 4.75a5.75 5.75 0 1 0 0 11.5a5.75 5.75 0 0 0 0-11.5Zm0-1.5a7.25 7.25 0 1 1 0 14.5a7.25 7.25 0 0 1 0-14.5Zm6.04 12.23l4.21 4.2l-1.06 1.07l-4.21-4.21l1.06-1.06Z"
+                                fill="currentColor"/>
+                      </svg>
+                    </button>
+                  </span>
+                </span>
+                    </label>
+                    <label class="ui-field">
+                <span class="ui-field__label-row">
+                  <span class="ui-field__label">
+                    Selector
+                  </span>
+                </span>
+                        <span class="ui-field__control">
                   <div class="ui-select" data-select>
                     <button class="ui-field-button" type="button" data-select-trigger>
-                      <span class="ui-field-button__content"><span data-select-value>Lorem Club</span></span>
-                      <svg class="ui-icon ui-icon--chevron" data-select-icon viewBox="0 0 24 24" aria-hidden="true"><path d="M6.47 8.97a.75.75 0 0 1 1.06 0L12 13.44l4.47-4.47a.75.75 0 1 1 1.06 1.06l-5 5a.75.75 0 0 1-1.06 0l-5-5a.75.75 0 0 1 0-1.06Z" fill="currentColor"/></svg>
+                      <span class="ui-field-button__content">
+                        <span data-select-value>
+                          Lorem
+                        </span>
+                      </span>
+                      <svg class="ui-icon ui-icon--chevron" data-select-icon viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                                d="M6.47 8.97a.75.75 0 0 1 1.06 0L12 13.44l4.47-4.47a.75.75 0 1 1 1.06 1.06l-5 5a.75.75 0 0 1-1.06 0l-5-5a.75.75 0 0 1 0-1.06Z"
+                                fill="currentColor"/>
+                      </svg>
                     </button>
                     <div class="ui-select__menu" hidden>
-                      <button class="ui-select__option ui-select__option--selected" type="button">Lorem Club</button>
-                      <button class="ui-select__option" type="button">Ipsum Crew</button>
-                      <button class="ui-select__option" type="button">Dolor Team</button>
+                      <button class="ui-select__option ui-select__option--selected" type="button">
+                        Option 0
+                      </button>
+                      <button class="ui-select__option" type="button">
+                        Option 1
+                      </button>
+                      <button class="ui-select__option" type="button">
+                        Option 2
+                      </button>
+                      <button class="ui-select__option" type="button">
+                        Option 3
+                      </button>
                     </div>
                   </div>
                 </span>
-                <span class="ui-field__helper">Lorem ipsum dolor sit amet.</span>
-              </label>
-              <div class="ui-field">
-                <span class="ui-field__label-row"><span class="ui-field__label">Lorem count</span></span>
-                <span class="ui-field__control">
-                  <span class="ui-stepper" data-stepper data-stepper-min="10" data-stepper-max="80" data-stepper-initial="40">
-                    <button class="ui-stepper__button" data-stepper-minus type="button" aria-label="Lorem minus">−</button>
-                    <span class="ui-stepper__value" data-stepper-value>40 lorem</span>
-                    <button class="ui-stepper__button ui-stepper__button--plus" data-stepper-plus type="button" aria-label="Lorem plus">+</button>
+                        <span class="ui-field__helper">
+                  Lorem ipsum dolor sit amet.
+                </span>
+                    </label>
+                    <label class="ui-field">
+                <span class="ui-field__label-row">
+                  <span
+                          class="ui-field__label">
+                    Badge collection
                   </span>
                 </span>
-                <span class="ui-field__helper">Lorem ipsum dolor sit amet.</span>
-              </div>
-              <label class="ui-field"><span class="ui-field__label-row"><span class="ui-field__label">Lorem readonly</span></span><span class="ui-field__control"><span class="ui-row ui-row--muted"><span>ID: LRM-20394</span><span class="ui-text-muted ui-text-muted--xs">Lorem readonly</span></span></span><span class="ui-field__helper">Lorem ipsum dolor sit amet.</span></label>
+                        <span class="ui-field__control">
+                  <span
+                          class="ui-inline">
+                    <span class="ui-badge ui-badge--booked">
+                      Option 1
+                    </span>
+                    <span
+                            class="ui-badge ui-badge--booked">
+                      Option 2
+                    </span>
+                    <span
+                            class="ui-badge">
+                      Option 3
+                    </span>
+                  </span>
+                </span>
+                        <span class="ui-field__helper">
+                  Lorem ipsum dolor sit amet.
+                </span>
+                    </label>
+                    <div class="ui-grid ui-grid--choices">
+                        <label class="ui-choice">
+                            <input class="ui-choice__input" type="checkbox" checked>
+                            <span class="ui-choice__icon ui-choice__icon--checkbox">
+                    <span
+                            class="ui-choice__mark ui-choice__mark--checkbox">
+                    </span>
+                  </span>
+                            <span class="ui-choice__label">
+                    Option 1
+                  </span>
+                        </label>
+                        <label class="ui-choice">
+                            <input class="ui-choice__input" type="checkbox">
+                            <span class="ui-choice__icon ui-choice__icon--checkbox">
+                    <span
+                            class="ui-choice__mark ui-choice__mark--checkbox">
+                    </span>
+                  </span>
+                            <span class="ui-choice__label">
+                    Option 2
+                  </span>
+                        </label>
+                        <label class="ui-choice">
+                            <input class="ui-choice__input" type="radio" name="visibility" checked>
+                            <span class="ui-choice__icon ui-choice__icon--radio">
+                    <span
+                            class="ui-choice__mark ui-choice__mark--radio">
+                    </span>
+                  </span>
+                            <span class="ui-choice__label">
+                    Option 1
+                  </span>
+                        </label>
+                        <label class="ui-choice">
+                            <input class="ui-choice__input" type="radio" name="visibility">
+                            <span class="ui-choice__icon ui-choice__icon--radio">
+                    <span
+                            class="ui-choice__mark ui-choice__mark--radio">
+                    </span>
+                  </span>
+                            <span class="ui-choice__label">
+                    Option 2
+                  </span>
+                        </label>
+                    </div>
+                </section>
+                <section class="ui-card ui-stack">
+                    <header class="ui-section-header">
+                        <h2 class="ui-section-header__title">
+                            Inputs 2
+                        </h2>
+                        <p class="ui-section-header__subtitle">
+                            Lorem ipsum dolor sit amet.
+                        </p>
+                    </header>
+                    <div class="ui-grid ui-grid--two-tight">
+                        <label class="ui-field">
+                  <span class="ui-field__label-row">
+                    <span class="ui-field__label">
+                      Date
+                    </span>
+                  </span>
+                            <span
+                                    class="ui-field__control">
+                    <span class="ui-date-field">
+                      <input
+                              class="ui-date-field__input" id="eventDateInput" type="date" value="2026-04-11">
+                      <span
+                              class="ui-date-field__icon" aria-hidden="true">
+                        <svg class="ui-icon ui-icon--calendar"
+                             viewBox="0 0 24 24">
+                          <path
+                                  d="M7 2.75a.75.75 0 0 1 .75.75V5h8.5V3.5a.75.75 0 0 1 1.5 0V5h.75A2.5 2.5 0 0 1 21 7.5v10A2.5 2.5 0 0 1 18.5 20h-13A2.5 2.5 0 0 1 3 17.5v-10A2.5 2.5 0 0 1 5.5 5h.75V3.5A.75.75 0 0 1 7 2.75ZM4.5 9v8.5c0 .55.45 1 1 1h13a1 1 0 0 0 1-1V9h-15Zm1-2.5a1 1 0 0 0-1 1V7.5h15v-.0a1 1 0 0 0-1-1h-.75v1a.75.75 0 0 1-1.5 0v-1h-8.5v1a.75.75 0 0 1-1.5 0v-1H5.5Z"
+                                  fill="currentColor"/>
+                        </svg>
+                      </span>
+                    </span>
+                  </span>
+                            <span class="ui-field__helper">
+                    Lorem ipsum dolor sit amet.
+                  </span>
+                        </label>
+                    </div>
+                    <div class="ui-grid ui-grid--two-tight">
+                        <label class="ui-toggle">
+                            <input class="ui-toggle__input" type="checkbox" checked>
+                            <span class="ui-toggle__label">
+                    Lorem toggle on
+                  </span>
+                            <span class="ui-toggle__track">
+                    <span class="ui-toggle__thumb">
+                    </span>
+                  </span>
+                        </label>
+                    </div>
+                </section>
+                <section class="ui-card ui-stack">
+                    <header class="ui-section-header">
+                        <h2 class="ui-section-header__title">
+                            Inputs 3
+                        </h2>
+                        <p class="ui-section-header__subtitle">
+                            Lorem ipsum dolor sit amet.
+                        </p>
+                    </header>
+                    <div class="ui-grid ui-grid--two-tight">
+                        <div class="ui-field">
+                  <span class="ui-field__label-row">
+                    <span class="ui-field__label">
+                      Files
+                    </span>
+                  </span>
+                            <span
+                                    class="ui-field__control">
+                    <label class="ui-dropzone">
+                      <input class="ui-dropzone__input" id="demoFileInput" type="file">
+                      <span>
+                        <strong
+                                class="ui-card-title" id="demoFileLabel">
+                          Upload
+                        </strong>
+                        <span
+                                class="ui-text-muted ui-text-muted--xs">
+                          Lorem ipsum dolor
+                        </span>
+                      </span>
+                      <span
+                              class="ui-text-muted">
+                        ⤴
+                      </span>
+                    </label>
+                  </span>
+                            <span class="ui-field__helper">
+                    Lorem ipsum dolor sit amet.
+                  </span>
+                        </div>
+
+                        <div class="ui-field">
+                  <span class="ui-field__label-row">
+                    <span class="ui-field__label">
+                      Count
+                    </span>
+                  </span>
+                            <span class="ui-field__control">
+                    <span class="ui-stepper" data-stepper data-stepper-min="10" data-stepper-max="80"
+                          data-stepper-initial="40">
+                      <button class="ui-stepper__button" data-stepper-minus type="button"
+                              aria-label="Lorem minus">
+                        −
+                      </button>
+                      <input class="ui-stepper__value" data-stepper-value type="text" value="40" readonly>
+                      <button class="ui-stepper__button ui-stepper__button--plus" data-stepper-plus type="button"
+                              aria-label="Lorem plus">
+                        +
+                      </button>
+                    </span>
+                  </span>
+                            <span class="ui-field__helper">
+                    Lorem ipsum dolor sit amet.
+                  </span>
+                        </div>
+                        <label class="ui-field">
+                  <span class="ui-field__label-row">
+                    <span class="ui-field__label">
+                      Readonly
+                    </span>
+                  </span>
+                            <span
+                                    class="ui-field__control">
+                    <input class="ui-field__input ui-field__input--readonly" type="text" value="ID: LRM-20394" readonly>
+                  </span>
+                            <span
+                                    class="ui-field__helper">
+                    Lorem ipsum dolor sit amet.
+                  </span>
+                        </label>
+                    </div>
+                </section>
             </div>
-            <div class="ui-grid ui-grid--two-tight">
-              <label class="ui-field"><span class="ui-field__label-row"><span class="ui-field__label">Lorem disabled</span></span><span class="ui-field__control"><button class="ui-field-button ui-field-button--muted" type="button" disabled><span>Lorem option</span><svg class="ui-icon ui-icon--chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.47 8.97a.75.75 0 0 1 1.06 0L12 13.44l4.47-4.47a.75.75 0 1 1 1.06 1.06l-5 5a.75.75 0 0 1-1.06 0l-5-5a.75.75 0 0 1 0-1.06Z" fill="currentColor"/></svg></button></span><span class="ui-field__helper">Lorem ipsum dolor sit amet.</span></label>
-              <label class="ui-field"><span class="ui-field__label-row"><span class="ui-field__label">Lorem suggest</span></span><span class="ui-field__control ui-field__control--focus"><span class="ui-stack ui-stack--xs"><span id="autocompleteValue">Lorem point: Ipsum Seaside</span><button class="ui-suggestion" data-suggestion type="button">Lorem suggestion one</button><button class="ui-suggestion" data-suggestion type="button">Lorem suggestion two</button></span></span><span class="ui-field__helper">Lorem ipsum dolor sit amet.</span></label>
+            <section class="ui-card ui-stack">
+                <header class="ui-section-header">
+                    <h2 class="ui-section-header__title">
+                        Typograph
+                    </h2>
+                    <p class="ui-section-header__subtitle">
+                        Lorem ipsum dolor sit amet.
+                    </p>
+                </header>
+                <div class="ui-typography">
+                    <h1>
+                        H1. Lorem ipsum dolor
+                    </h1>
+                    <h2>
+                        H2. Lorem ipsum dolor
+                    </h2>
+                    <h3>
+                        H3. Lorem ipsum dolor
+                    </h3>
+                    <h4>
+                        H4. Lorem ipsum dolor
+                    </h4>
+                    <h5>
+                        H5. Lorem ipsum dolor
+                    </h5>
+                    <h6>
+                        H6. Lorem ipsum dolor
+                    </h6>
+                    <p>
+                        Lorem ipsum dolor sit amet,
+                        <b>
+                            consectetur
+                        </b>
+                        <strong>
+                            adipiscing
+                        </strong>
+                        <i>
+                            elit
+                        </i>
+                        ,
+                        <em>
+                            sed do
+                        </em>
+                        ,
+                        <mark>
+                            eiusmod
+                        </mark>
+                        ,
+                        <small>
+                            tempor
+                        </small>
+                        ,
+                        <code>
+                            Lorem ipsum
+                        </code>
+                        et
+                        <a href="#">
+                            Lorem ipsum
+                        </a>
+                        .
+                    </p>
+                    <p>
+                        <q>
+                            Lorem ipsum dolor sit amet
+                        </q>
+                        et
+                        <abbr title="Lorem Ipsum">
+                            LI
+                        </abbr>
+                        lorem example.
+                    </p>
+                    <blockquote>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+                    </blockquote>
+                    <ul>
+                        <li>
+                            Lorem item one
+                        </li>
+                        <li>
+                            Lorem item two
+                        </li>
+                    </ul>
+                    <ol>
+                        <li>
+                            Lorem step one
+                        </li>
+                        <li>
+                            Lorem step two
+                        </li>
+                    </ol>
+                </div>
+            </section>
+            <div class="ui-grid ui-grid--showcase">
+                <section class="ui-card ui-modal-card" id="demoModal">
+                    <div class="ui-modal-card__header">
+                        <div>
+                            <h3 class="ui-card-title">
+                                Modal title
+                            </h3>
+                            <p class="ui-text-muted ui-text-muted--xs">
+                                Desktop modal
+                            </p>
+                        </div>
+                        <button class="ui-modal-card__close" id="hideModal" type="button">
+                  <span
+                          class="ui-visually-hidden">
+                    Lorem close
+                  </span>
+                        </button>
+                    </div>
+                    <div class="ui-stack">
+                        <p class="ui-text-muted">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+                        </p>
+                        <div class="ui-surface-panel">
+                            <div class="ui-card-title">
+                                Some title
+                            </div>
+                            <div class="ui-text-muted ui-text-muted--xs">
+                                Lorem 19:00 lorem 38/40. Ipsum dolor sit amet.
+                            </div>
+                        </div>
+                        <div class="ui-actions ui-actions--end">
+                            <button class="ui-button" type="button">
+                                Cancel
+                            </button>
+                            <button class="ui-button ui-button--primary" type="button">
+                                Confirm
+                            </button>
+                        </div>
+                    </div>
+                </section>
+                <section class="ui-card ui-state-card" id="modalRestore" hidden>
+                    <div class="ui-state-card__top">
+                <span class="ui-badge">
+                  Hidden
+                </span>
+                        <button class="ui-button ui-button--tint" id="showModal" type="button">
+                            Restore
+                        </button>
+                    </div>
+                    <div class="ui-stack ui-stack--xs">
+                        <h3 class="ui-card-title">
+                            Modal hidden
+                        </h3>
+                        <p class="ui-text-muted">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        </p>
+                    </div>
+                </section>
+                <section class="ui-card ui-bottom-sheet">
+                    <div class="ui-bottom-sheet__handle">
+                    </div>
+                    <div class="ui-stack">
+                        <div>
+                            <h3 class="ui-card-title">
+                                Sheet
+                            </h3>
+                        </div>
+                        <div class="ui-inline" data-pill-group="sheet-filters" data-pill-mode="multiple">
+                            <button class="ui-button ui-button--pill ui-pill ui-button--pill-active ui-pill--active"
+                                    type="button">
+                                Tab 1
+                            </button>
+                            <button class="ui-button ui-button--pill ui-pill ui-button--pill-active ui-pill--active"
+                                    type="button">
+                                Tab 2
+                            </button>
+                            <button class="ui-button ui-button--pill ui-pill" type="button">
+                                Tab 3
+                            </button>
+                            <button class="ui-button ui-button--pill ui-pill" type="button">
+                                Tab 4
+                            </button>
+                            <button class="ui-button ui-button--pill ui-pill" type="button">
+                                Tab 5
+                            </button>
+                        </div>
+                        <div class="ui-grid ui-grid--two-tight">
+                            <div class="ui-surface-panel">
+                                <div class="ui-card-title">
+                                    Period
+                                </div>
+                                <div class="ui-text-muted ui-text-muted--xs">
+                                    Any date
+                                </div>
+                            </div>
+                            <div class="ui-surface-panel">
+                                <div class="ui-card-title">
+                                    NN
+                                </div>
+                                <div class="ui-text-muted ui-text-muted--xs">
+                                    City
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ui-grid ui-grid--two-tight">
+                            <button class="ui-button" type="button">
+                                Reset
+                            </button>
+                            <button class="ui-button ui-button--primary" type="button">
+                                Apply
+                            </button>
+                        </div>
+                    </div>
+                </section>
             </div>
-          </section>
+            <div class="ui-grid ui-grid--states">
+                <section class="ui-card ui-state-card">
+                    <div class="ui-state-card__top">
+                <span class="ui-badge">
+                  State
+                </span>
+                        <button class="ui-button ui-button--tint" type="button">
+                            Reset
+                        </button>
+                    </div>
+                    <div class="ui-stack ui-stack--xs">
+                        <h3 class="ui-card-title">
+                            Empty
+                        </h3>
+                        <p class="ui-text-muted">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        </p>
+                    </div>
+                </section>
+                <section class="ui-card ui-state-card">
+                    <div class="ui-state-card__top">
+                <span class="ui-badge ui-badge--info">
+                  Lorem info
+                </span>
+                        <button class="ui-button ui-button--tint" type="button">
+                            Guide
+                        </button>
+                    </div>
+                    <div class="ui-stack ui-stack--xs">
+                        <h3 class="ui-card-title">
+                            Loading
+                        </h3>
+                        <p class="ui-text-muted">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+                        </p>
+                    </div>
+                </section>
+                <section class="ui-card ui-state-card">
+                    <div class="ui-state-card__top">
+                <span class="ui-badge ui-badge--danger">
+                  Error
+                </span>
+                        <button class="ui-button ui-button--tint" type="button">
+                            Retry
+                        </button>
+                    </div>
+                    <div class="ui-stack ui-stack--xs">
+                        <h3 class="ui-card-title">
+                            Failure
+                        </h3>
+                        <p class="ui-text-muted">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+                        </p>
+                    </div>
+                </section>
+            </div>
+            <section class="ui-card ui-table-card">
+                <div class="ui-table-card__header">
+                    <div>
+                        <h3 class="ui-card-title">
+                            Table
+                        </h3>
+                        <p class="ui-text-muted ui-text-muted--xs">
+                            Lorem desktop pattern
+                        </p>
+                    </div>
+                    <button class="ui-button" type="button">
+                        Export
+                    </button>
+                </div>
+                <div class="ui-table-wrap">
+                    <table class="ui-table">
+                        <thead>
+                        <tr>
+                            <th>
+                                Col 1
+                            </th>
+                            <th>
+                                Col 2
+                            </th>
+                            <th>
+                                Col 3
+                            </th>
+                            <th>
+                                Col 4
+                            </th>
+                            <th>
+                                Col 5
+                            </th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>
+                                Value 1
+                            </td>
+                            <td>
+                                5:45
+                            </td>
+                            <td>
+                                Value 12
+                            </td>
+                            <td>
+                                <strong>
+                                    Strong
+                                </strong>
+                            </td>
+                            <td>
+                                No
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Value 1
+                            </td>
+                            <td>
+                                5:45
+                            </td>
+                            <td>
+                                Value 12
+                            </td>
+                            <td>
+                                <strong>
+                                    Strong
+                                </strong>
+                            </td>
+                            <td>
+                                No
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Value 1
+                            </td>
+                            <td>
+                                5:45
+                            </td>
+                            <td>
+                                Value 12
+                            </td>
+                            <td>
+                                <strong>
+                                    Strong
+                                </strong>
+                            </td>
+                            <td>
+                                No
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
         </div>
-
-        <div class="ui-grid ui-grid--date-time">
-          <section class="ui-card ui-stack">
-            <header class="ui-section-header"><h2 class="ui-section-header__title">Lorem calendar</h2><p class="ui-section-header__subtitle">Lorem ipsum dolor sit amet.</p></header>
-            <div class="ui-calendar" data-calendar>
-              <span class="ui-calendar__weekday">L1</span><span class="ui-calendar__weekday">L2</span><span class="ui-calendar__weekday">L3</span><span class="ui-calendar__weekday">L4</span><span class="ui-calendar__weekday">L5</span><span class="ui-calendar__weekday">L6</span><span class="ui-calendar__weekday">L7</span>
-              <button class="ui-calendar__date" type="button">1</button><button class="ui-calendar__date" type="button">2</button><button class="ui-calendar__date" type="button">3</button><button class="ui-calendar__date" type="button">4</button><button class="ui-calendar__date" type="button">5</button><button class="ui-calendar__date" type="button">6</button><button class="ui-calendar__date" type="button">7</button>
-              <button class="ui-calendar__date" type="button">8</button><button class="ui-calendar__date" type="button">9</button><button class="ui-calendar__date" type="button">10</button><button class="ui-calendar__date ui-calendar__date--selected" type="button">11</button><button class="ui-calendar__date ui-calendar__date--soft" type="button">12</button><button class="ui-calendar__date" type="button">13</button><button class="ui-calendar__date" type="button">14</button>
-              <button class="ui-calendar__date" type="button">15</button><button class="ui-calendar__date" type="button">16</button><button class="ui-calendar__date" type="button">17</button><button class="ui-calendar__date" type="button">18</button><button class="ui-calendar__date" type="button">19</button><button class="ui-calendar__date" type="button">20</button><button class="ui-calendar__date" type="button">21</button>
-              <button class="ui-calendar__date" type="button">22</button><button class="ui-calendar__date" type="button">23</button><button class="ui-calendar__date" type="button">24</button><button class="ui-calendar__date" type="button">25</button><button class="ui-calendar__date" type="button">26</button><button class="ui-calendar__date" type="button">27</button><button class="ui-calendar__date" type="button">28</button>
-              <button class="ui-calendar__date" type="button">29</button><button class="ui-calendar__date" type="button">30</button><button class="ui-calendar__date" type="button"></button><button class="ui-calendar__date" type="button"></button><button class="ui-calendar__date" type="button"></button>
-            </div>
-          </section>
-
-          <section class="ui-card ui-stack">
-            <header class="ui-section-header"><h2 class="ui-section-header__title">Lorem time</h2><p class="ui-section-header__subtitle">Lorem ipsum dolor sit amet.</p></header>
-            <div class="ui-grid ui-grid--two-tight">
-              <div class="ui-surface-panel"><div class="ui-card-title">Lorem start</div><div class="ui-emphasis" id="timeValue">18:30</div><div class="ui-text-muted ui-text-muted--xs">Lorem/Zone</div></div>
-              <div class="ui-surface-panel"><div class="ui-card-title">Lorem duration</div><div class="ui-emphasis ui-emphasis--default">90 min</div><div class="ui-text-muted ui-text-muted--xs">Lorem end 20:00</div></div>
-            </div>
-            <div class="ui-inline" data-pill-group="time-group" data-pill-mode="single">
-              <button class="ui-button ui-button--pill ui-pill" type="button">18:00</button>
-              <button class="ui-button ui-button--pill ui-pill ui-button--pill-active ui-pill--active" type="button">18:30</button>
-              <button class="ui-button ui-button--pill ui-pill" type="button">19:00</button>
-              <button class="ui-button ui-button--pill ui-pill" type="button">19:30</button>
-              <button class="ui-button ui-button--pill ui-pill" type="button">20:00</button>
-            </div>
-          </section>
-        </div>
-
-        <section class="ui-card ui-stack">
-          <header class="ui-section-header"><h2 class="ui-section-header__title">Lorem type</h2><p class="ui-section-header__subtitle">Lorem ipsum dolor sit amet.</p></header>
-          <div class="ui-typography">
-            <h1>H1. Lorem ipsum dolor</h1>
-            <h2>H2. Lorem ipsum dolor</h2>
-            <h3>H3. Lorem ipsum dolor</h3>
-            <h4>H4. Lorem ipsum dolor</h4>
-            <h5>H5. Lorem ipsum dolor</h5>
-            <h6>H6. Lorem ipsum dolor</h6>
-            <p>Lorem ipsum dolor sit amet, <b>consectetur</b> <strong>adipiscing</strong> <i>elit</i>, <em>sed do</em>, <mark>eiusmod</mark>, <small>tempor</small>, <code>lorem_code()</code> et <a href="#">lorem link</a>.</p>
-            <p><q>Lorem ipsum dolor sit amet</q> et <abbr title="Lorem Ipsum">LI</abbr> lorem example.</p>
-            <blockquote>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</blockquote>
-            <ul>
-              <li>Lorem item one</li>
-              <li>Lorem item two</li>
-            </ul>
-            <ol>
-              <li>Lorem step one</li>
-              <li>Lorem step two</li>
-            </ol>
-          </div>
-        </section>
-
-        <div class="ui-grid ui-grid--showcase">
-          <section class="ui-card ui-modal-card" id="demoModal">
-            <div class="ui-modal-card__header">
-              <div><h3 class="ui-card-title">Lorem modal title</h3><p class="ui-text-muted ui-text-muted--xs">Lorem desktop modal</p></div>
-              <button class="ui-modal-card__close" id="hideModal" type="button"><span class="ui-visually-hidden">Lorem close</span></button>
-            </div>
-            <div class="ui-stack">
-              <p class="ui-text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
-              <div class="ui-surface-panel"><div class="ui-card-title">Lorem preview</div><div class="ui-text-muted ui-text-muted--xs">Lorem 19:00 lorem 38/40. Ipsum dolor sit amet.</div></div>
-              <div class="ui-actions ui-actions--end"><button class="ui-button" type="button">Lorem cancel</button><button class="ui-button ui-button--primary" type="button">Lorem confirm</button></div>
-            </div>
-          </section>
-
-          <section class="ui-card ui-state-card" id="modalRestore" hidden>
-            <div class="ui-state-card__top"><span class="ui-badge">Lorem hidden</span><button class="ui-button ui-button--tint" id="showModal" type="button">Lorem restore</button></div>
-            <div class="ui-stack ui-stack--xs"><h3 class="ui-card-title">Lorem modal hidden</h3><p class="ui-text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></div>
-          </section>
-
-          <section class="ui-card ui-bottom-sheet">
-            <div class="ui-bottom-sheet__handle"></div>
-            <div class="ui-stack">
-              <div><h3 class="ui-card-title">Lorem sheet</h3><p class="ui-text-muted ui-text-muted--xs">Lorem mobile sheet</p></div>
-              <div class="ui-inline" data-pill-group="sheet-filters" data-pill-mode="multiple">
-                <button class="ui-button ui-button--pill ui-pill ui-button--pill-active ui-pill--active" type="button">Lorem</button>
-                <button class="ui-button ui-button--pill ui-pill ui-button--pill-active ui-pill--active" type="button">Ipsum</button>
-                <button class="ui-button ui-button--pill ui-pill" type="button">Dolor</button>
-                <button class="ui-button ui-button--pill ui-pill" type="button">Amet</button>
-                <button class="ui-button ui-button--pill ui-pill" type="button">Tempor</button>
-              </div>
-              <div class="ui-grid ui-grid--two-tight">
-                <div class="ui-surface-panel"><div class="ui-card-title">Lorem period</div><div class="ui-text-muted ui-text-muted--xs">Lorem any date</div></div>
-                <div class="ui-surface-panel"><div class="ui-card-title">Lorem city</div><div class="ui-text-muted ui-text-muted--xs">Lorem town</div></div>
-              </div>
-              <div class="ui-grid ui-grid--two-tight"><button class="ui-button" type="button">Lorem reset</button><button class="ui-button ui-button--primary" type="button">Lorem apply</button></div>
-            </div>
-          </section>
-        </div>
-
-        <div class="ui-grid ui-grid--states">
-          <section class="ui-card ui-state-card"><div class="ui-state-card__top"><span class="ui-badge">Lorem state</span><button class="ui-button ui-button--tint" type="button">Lorem reset</button></div><div class="ui-stack ui-stack--xs"><h3 class="ui-card-title">Lorem empty</h3><p class="ui-text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></div></section>
-          <section class="ui-card ui-state-card"><div class="ui-state-card__top"><span class="ui-badge ui-badge--info">Lorem info</span><button class="ui-button ui-button--tint" type="button">Lorem guide</button></div><div class="ui-stack ui-stack--xs"><h3 class="ui-card-title">Lorem loading</h3><p class="ui-text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p></div></section>
-          <section class="ui-card ui-state-card"><div class="ui-state-card__top"><span class="ui-badge ui-badge--danger">Lorem error</span><button class="ui-button ui-button--tint" type="button">Lorem retry</button></div><div class="ui-stack ui-stack--xs"><h3 class="ui-card-title">Lorem failure</h3><p class="ui-text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p></div></section>
-        </div>
-
-        <section class="ui-card ui-table-card">
-          <div class="ui-table-card__header">
-            <div><h3 class="ui-card-title">Lorem table</h3><p class="ui-text-muted ui-text-muted--xs">Lorem desktop pattern</p></div>
-            <button class="ui-button" type="button">Lorem CSV</button>
-          </div>
-          <div class="ui-table-wrap">
-            <table class="ui-table">
-              <thead><tr><th>Lorem</th><th>Ipsum</th><th>Dolor</th><th>Sit</th><th>Amet</th></tr></thead>
-              <tbody>
-                <tr><td>Lorem one</td><td>5:45</td><td>Lorem 2</td><td><strong>Lorem</strong></td><td>No</td></tr>
-                <tr><td>Lorem two</td><td>4:30</td><td>Lorem 1</td><td><strong>Ipsum</strong></td><td>Yes</td></tr>
-                <tr><td>Lorem three</td><td>5:05</td><td>Lorem 3</td><td><strong>Dolor</strong></td><td>No</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-      </div>
     </div>
-  </main>
-
-  <script>
+</main>
+<script>
     const root = document.getElementById('ui-root');
     const themeButtons = document.querySelectorAll('[data-theme-toggle]');
     themeButtons.forEach((button) => {
-      button.addEventListener('click', () => {
-        root.setAttribute('data-theme', button.getAttribute('data-theme-toggle'));
-        themeButtons.forEach((item) => item.classList.toggle('ui-theme-switcher__button--active', item === button));
-      });
+        button.addEventListener('click', () => {
+            root.setAttribute('data-theme', button.getAttribute('data-theme-toggle'));
+            themeButtons.forEach((item) => item.classList.toggle('ui-theme-switcher__button--active', item === button));
+        });
     });
 
     document.getElementById('locationTrigger')?.addEventListener('click', () => {
-      document.getElementById('locationValue').textContent = 'Lorem ipsum dolor sit amet';
+        document.getElementById('locationValue').textContent = 'Lorem ipsum dolor sit amet';
     });
 
     const searchInput = document.getElementById('searchInput');
     document.getElementById('searchTrigger')?.addEventListener('click', () => {
-      if (searchInput) searchInput.value = 'Lorem ipsum dolor sit amet';
-    });
-
-    document.querySelectorAll('[data-checkbox]').forEach((button) => {
-      button.addEventListener('click', () => {
-        const icon = button.querySelector('.ui-choice__icon');
-        const checked = icon.classList.toggle('ui-choice__icon--checked');
-        icon.innerHTML = checked ? '<span class="ui-choice__mark ui-choice__mark--checkbox"></span>' : '';
-      });
-    });
-
-    document.querySelectorAll('[data-radio]').forEach((button) => {
-      button.addEventListener('click', () => {
-        const group = button.getAttribute('data-radio');
-        document.querySelectorAll(`[data-radio="${group}"]`).forEach((item) => {
-          const icon = item.querySelector('.ui-choice__icon');
-          icon.classList.remove('ui-choice__icon--checked');
-          icon.innerHTML = '';
-        });
-        const icon = button.querySelector('.ui-choice__icon');
-        icon.classList.add('ui-choice__icon--checked');
-        icon.innerHTML = '<span class="ui-choice__mark ui-choice__mark--radio"></span>';
-      });
-    });
-
-    document.querySelectorAll('[data-switch]').forEach((button) => {
-      button.addEventListener('click', () => {
-        button.querySelector('.ui-toggle__track').classList.toggle('ui-toggle__track--enabled');
-      });
+        if (searchInput) searchInput.value = 'Lorem ipsum dolor sit amet';
     });
 
     document.querySelectorAll('[data-pill-group]').forEach((group) => {
-      const mode = group.getAttribute('data-pill-mode');
-      group.querySelectorAll('.ui-pill').forEach((pill) => {
-        pill.addEventListener('click', () => {
-          if (mode === 'single') {
-            group.querySelectorAll('.ui-pill').forEach((item) => {
-              item.classList.remove('ui-pill--active');
-              item.classList.remove('ui-button--pill-active');
+        const mode = group.getAttribute('data-pill-mode');
+        group.querySelectorAll('.ui-pill').forEach((pill) => {
+            pill.addEventListener('click', () => {
+                if (mode === 'single') {
+                    group.querySelectorAll('.ui-pill').forEach((item) => {
+                        item.classList.remove('ui-pill--active');
+                        item.classList.remove('ui-button--pill-active');
+                    });
+                    pill.classList.add('ui-pill--active');
+                    pill.classList.add('ui-button--pill-active');
+                    if (group.getAttribute('data-pill-group') === 'time-group') {
+                        document.getElementById('timeValue').textContent = pill.textContent.trim();
+                    }
+                } else {
+                    pill.classList.toggle('ui-pill--active');
+                    pill.classList.toggle('ui-button--pill-active');
+                }
             });
-            pill.classList.add('ui-pill--active');
-            pill.classList.add('ui-button--pill-active');
-            if (group.getAttribute('data-pill-group') === 'time-group') {
-              document.getElementById('timeValue').textContent = pill.textContent.trim();
-            }
-          } else {
-            pill.classList.toggle('ui-pill--active');
-            pill.classList.toggle('ui-button--pill-active');
-          }
         });
-      });
     });
 
     document.querySelectorAll('[data-select]').forEach((select) => {
-      const trigger = select.querySelector('[data-select-trigger]');
-      const menu = select.querySelector('.ui-select__menu');
-      const valueNode = select.querySelector('[data-select-value]');
-      const icon = select.querySelector('[data-select-icon]');
-      trigger.addEventListener('click', () => {
-        const hidden = menu.hasAttribute('hidden');
-        document.querySelectorAll('.ui-select__menu').forEach((item) => item.setAttribute('hidden', 'hidden'));
-        document.querySelectorAll('[data-select-icon]').forEach((item) => item.classList.remove('ui-icon--open'));
-        if (hidden) {
-          menu.removeAttribute('hidden');
-          icon.classList.add('ui-icon--open');
-        }
-      });
-      menu.querySelectorAll('.ui-select__option').forEach((option) => {
-        option.addEventListener('click', () => {
-          menu.querySelectorAll('.ui-select__option').forEach((item) => item.classList.remove('ui-select__option--selected'));
-          option.classList.add('ui-select__option--selected');
-          valueNode.textContent = option.textContent.trim();
-          menu.setAttribute('hidden', 'hidden');
-          icon.classList.remove('ui-icon--open');
+        const trigger = select.querySelector('[data-select-trigger]');
+        const menu = select.querySelector('.ui-select__menu');
+        const valueNode = select.querySelector('[data-select-value]');
+        const icon = select.querySelector('[data-select-icon]');
+        trigger.addEventListener('click', () => {
+            const hidden = menu.hasAttribute('hidden');
+            document.querySelectorAll('.ui-select__menu').forEach((item) => item.setAttribute('hidden', 'hidden'));
+            document.querySelectorAll('[data-select-icon]').forEach((item) => item.classList.remove('ui-icon--open'));
+            if (hidden) {
+                menu.removeAttribute('hidden');
+                icon.classList.add('ui-icon--open');
+            }
         });
-      });
+        menu.querySelectorAll('.ui-select__option').forEach((option) => {
+            option.addEventListener('click', () => {
+                menu.querySelectorAll('.ui-select__option').forEach((item) => item.classList.remove('ui-select__option--selected'));
+                option.classList.add('ui-select__option--selected');
+                valueNode.textContent = option.textContent.trim();
+                menu.setAttribute('hidden', 'hidden');
+                icon.classList.remove('ui-icon--open');
+            });
+        });
     });
 
     document.addEventListener('click', (event) => {
-      document.querySelectorAll('[data-select]').forEach((select) => {
-        if (!select.contains(event.target)) {
-          select.querySelector('.ui-select__menu')?.setAttribute('hidden', 'hidden');
-          select.querySelector('[data-select-icon]')?.classList.remove('ui-icon--open');
-        }
-      });
+        document.querySelectorAll('[data-select]').forEach((select) => {
+            if (!select.contains(event.target)) {
+                select.querySelector('.ui-select__menu')?.setAttribute('hidden', 'hidden');
+                select.querySelector('[data-select-icon]')?.classList.remove('ui-icon--open');
+            }
+        });
     });
 
     document.querySelectorAll('[data-suggestion]').forEach((button) => {
-      button.addEventListener('click', () => {
-        document.getElementById('autocompleteValue').textContent = button.textContent.trim();
-      });
+        button.addEventListener('click', () => {
+            document.getElementById('autocompleteValue').textContent = button.textContent.trim();
+        });
+    });
+
+    const demoFileInput = document.getElementById('demoFileInput');
+    const demoFileLabel = document.getElementById('demoFileLabel');
+    demoFileInput?.addEventListener('change', () => {
+        const fileName = demoFileInput.files?.[0]?.name;
+        if (demoFileLabel) demoFileLabel.textContent = fileName || 'Upload';
     });
 
     document.querySelectorAll('[data-stepper]').forEach((stepper) => {
-      const valueNode = stepper.querySelector('[data-stepper-value]');
-      const minus = stepper.querySelector('[data-stepper-minus]');
-      const plus = stepper.querySelector('[data-stepper-plus]');
-      const min = Number(stepper.getAttribute('data-stepper-min') || 0);
-      const max = Number(stepper.getAttribute('data-stepper-max') || 999);
+        const valueNode = stepper.querySelector('[data-stepper-value]');
+        const minus = stepper.querySelector('[data-stepper-minus]');
+        const plus = stepper.querySelector('[data-stepper-plus]');
+        const min = Number(stepper.getAttribute('data-stepper-min') || 0);
+        const max = Number(stepper.getAttribute('data-stepper-max') || 999);
 
-      const render = (value) => {
-        valueNode.textContent = `${value} lorem`;
-      };
+        const render = (value) => {
+            valueNode.value = `${value}`;
+        };
 
-      minus?.addEventListener('click', (event) => {
-        event.stopPropagation();
-        const current = Number(valueNode.textContent.replace(/\D/g, ''));
-        render(Math.max(min, current - 1));
-      });
+        minus?.addEventListener('click', (event) => {
+            event.stopPropagation();
+            const current = Number(valueNode.value.replace(/\D/g, ''));
+            render(Math.max(min, current - 1));
+        });
 
-      plus?.addEventListener('click', (event) => {
-        event.stopPropagation();
-        const current = Number(valueNode.textContent.replace(/\D/g, ''));
-        render(Math.min(max, current + 1));
-      });
+        plus?.addEventListener('click', (event) => {
+            event.stopPropagation();
+            const current = Number(valueNode.value.replace(/\D/g, ''));
+            render(Math.min(max, current + 1));
+        });
     });
 
     const eventDateInput = document.getElementById('eventDateInput');
     const calendarButtons = document.querySelectorAll('[data-calendar] .ui-calendar__date');
 
     const syncCalendarSelection = (day) => {
-      calendarButtons.forEach((item) => item.classList.remove('ui-calendar__date--selected', 'ui-calendar__date--soft'));
-      const selected = Array.from(calendarButtons).find((button) => button.textContent.trim() === String(day));
-      if (!selected) return;
-      selected.classList.add('ui-calendar__date--selected');
-      const next = selected.nextElementSibling;
-      if (next?.classList.contains('ui-calendar__date') && next.textContent.trim()) next.classList.add('ui-calendar__date--soft');
+        calendarButtons.forEach((item) => item.classList.remove('ui-calendar__date--selected', 'ui-calendar__date--soft'));
+        const selected = Array.from(calendarButtons).find((button) => button.textContent.trim() === String(day));
+        if (!selected) return;
+        selected.classList.add('ui-calendar__date--selected');
+        const next = selected.nextElementSibling;
+        if (next?.classList.contains('ui-calendar__date') && next.textContent.trim()) next.classList.add('ui-calendar__date--soft');
     };
 
     eventDateInput?.addEventListener('input', () => {
-      const value = eventDateInput.value;
-      if (!value) return;
-      const [, , day] = value.split('-');
-      syncCalendarSelection(Number(day));
+        const value = eventDateInput.value;
+        if (!value) return;
+        const [, , day] = value.split('-');
+        syncCalendarSelection(Number(day));
     });
 
     calendarButtons.forEach((button) => {
-      button.addEventListener('click', () => {
-        if (!button.textContent.trim()) return;
-        const day = button.textContent.trim().padStart(2, '0');
-        if (eventDateInput) eventDateInput.value = `2026-04-${day}`;
-        syncCalendarSelection(button.textContent.trim());
-      });
+        button.addEventListener('click', () => {
+            if (!button.textContent.trim()) return;
+            const day = button.textContent.trim().padStart(2, '0');
+            if (eventDateInput) eventDateInput.value = `2026-04-${day}`;
+            syncCalendarSelection(button.textContent.trim());
+        });
     });
 
     const demoModal = document.getElementById('demoModal');
     const modalRestore = document.getElementById('modalRestore');
     document.getElementById('hideModal')?.addEventListener('click', () => {
-      demoModal.hidden = true;
-      modalRestore.hidden = false;
+        demoModal.hidden = true;
+        modalRestore.hidden = false;
     });
     document.getElementById('showModal')?.addEventListener('click', () => {
-      demoModal.hidden = false;
-      modalRestore.hidden = true;
+        demoModal.hidden = false;
+        modalRestore.hidden = true;
     });
-  </script>
+</script>
 </body>
 </html>
